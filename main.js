@@ -7,7 +7,7 @@
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
   const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
   const SIGMA = 10, RHO = 28, BETA = 8 / 3;
-  const DT = 0.005, STEPS_PER_FRAME = 4, MAX_STEPS = 6000;
+  const DT = 0.005, STEPS_PER_FRAME = 12, MAX_STEPS = 6000;
   let trails, colors, steps, frame, width, height, scale, originX, originY;
   let visible = false;
 
